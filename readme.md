@@ -38,9 +38,9 @@
 ### Beyond Code
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-v2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/craft-v2-light.svg">
-  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/craft-v2-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/craft-v3-light.svg">
+  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/craft-v3-light.svg" width="100%">
 </picture>
 
 <br>
