@@ -1,91 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="900" height="130" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136" width="900" height="136" fill="none">
   <defs>
+    <linearGradient id="ltCraftTopGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4A265" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C4A265" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#C4A265" stop-opacity="0" />
+    </linearGradient>
+
     <style>
+      .serif {
+        font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+      }
       .sans {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-family: "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
       }
-      .mono {
-        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      @keyframes goldBreathe {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.45; }
       }
-      @keyframes meterA {
-        0%, 100% { transform: scaleY(0.35); }
-        50% { transform: scaleY(1); }
+      .gold-accent {
+        animation: goldBreathe 5.5s ease-in-out infinite;
       }
-      @keyframes meterB {
-        0%, 100% { transform: scaleY(0.75); }
-        50% { transform: scaleY(0.28); }
-      }
-      @keyframes meterC {
-        0%, 100% { transform: scaleY(0.45); }
-        50% { transform: scaleY(0.92); }
-      }
-      .bar-a { transform-box: fill-box; transform-origin: bottom; animation: meterA 2.4s ease-in-out infinite; }
-      .bar-b { transform-box: fill-box; transform-origin: bottom; animation: meterB 2.9s ease-in-out infinite; }
-      .bar-c { transform-box: fill-box; transform-origin: bottom; animation: meterC 2.1s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Viewfinder frame -->
-  <rect x="0.5" y="0.5" width="899" height="129" rx="10" fill="#F6F8FA" stroke="#D0D7DE" />
+  <!-- Warm Nordic linen triptych card -->
+  <rect x="0.5" y="0.5" width="899" height="135" rx="12" fill="#FFFDF9" stroke="#E5DACB" />
 
-  <!-- Corner crop marks -->
-  <g stroke="#8C959F" stroke-width="1.2" opacity="0.8">
-    <path d="M16 28 V16 H28" />
-    <path d="M872 16 H884 V28" />
-    <path d="M16 102 V114 H28" />
-    <path d="M872 114 H884 V102" />
-  </g>
+  <!-- Subtle breathing gold top rule -->
+  <line x1="80" y1="1.2" x2="820" y2="1.2" stroke="url(#ltCraftTopGold)" stroke-width="1.6" class="gold-accent" />
 
-  <!-- Header strip -->
-  <text x="36" y="34" class="mono" font-size="9.5" letter-spacing="1.4" fill="#6E7781">
-    VIEWFINDER // VISUAL DISCIPLINES
+  <!-- Uppercase editorial kicker -->
+  <text x="450" y="34" class="sans" font-size="9" letter-spacing="2.8" fill="#9E7B3E" text-anchor="middle">
+    BEYOND CODE  &#x00B7;  VISUAL CRAFT
   </text>
 
-  <!-- Animated exposure / waveform indicator -->
-  <g opacity="0.85">
-    <text x="742" y="34" class="mono" font-size="9" letter-spacing="1" fill="#6E7781">
-      EV +0.3
-    </text>
-    <rect x="802" y="21" width="3" height="13" rx="1" fill="#0969DA" class="bar-a" />
-    <rect x="808" y="21" width="3" height="13" rx="1" fill="#4E7376" class="bar-b" />
-    <rect x="814" y="21" width="3" height="13" rx="1" fill="#C49B66" class="bar-c" />
-    <rect x="820" y="21" width="3" height="13" rx="1" fill="#B5745A" class="bar-a" />
-    <rect x="826" y="21" width="3" height="13" rx="1" fill="#6E7781" class="bar-b" />
-    <rect x="832" y="21" width="3" height="13" rx="1" fill="#0969DA" class="bar-c" />
-    <rect x="838" y="21" width="3" height="13" rx="1" fill="#4E7376" class="bar-a" />
-    <rect x="844" y="21" width="3" height="13" rx="1" fill="#C49B66" class="bar-b" />
-    <rect x="850" y="21" width="3" height="13" rx="1" fill="#7F5968" class="bar-c" />
-  </g>
-
-  <line x1="36" y1="44" x2="864" y2="44" stroke="#D8DEE4" stroke-width="1" />
+  <line x1="44" y1="48" x2="856" y2="48" stroke="#EDE3D5" stroke-width="1" />
 
   <!-- Column 1 -->
-  <text x="36" y="71" class="mono" font-size="10.5" letter-spacing="1" fill="#1F2328" font-weight="600">
-    01 / PHOTOGRAPHY &amp; VIDEOGRAPHY
+  <text x="48" y="80" class="serif" font-size="14" font-style="italic" fill="#B58E4C">
+    I.
   </text>
-  <text x="36" y="92" class="sans" font-size="12.5" fill="#57606A">
-    Framing, natural light, and visual pacing
+  <text x="68" y="80" class="serif" font-size="15.5" fill="#2C221E">
+    Photography &amp; Videography
+  </text>
+  <text x="68" y="102" class="sans" font-size="11.5" fill="#78685E">
+    Framing, natural light, and quiet visual pacing
   </text>
 
   <!-- Hairline divider 1 -->
-  <line x1="312" y1="58" x2="312" y2="104" stroke="#D8DEE4" stroke-width="1" />
+  <line x1="316" y1="62" x2="316" y2="112" stroke="#E5DACB" stroke-width="1" />
 
   <!-- Column 2 -->
-  <text x="336" y="71" class="mono" font-size="10.5" letter-spacing="1" fill="#1F2328" font-weight="600">
-    02 / COLOR GRADING
+  <text x="344" y="80" class="serif" font-size="14" font-style="italic" fill="#B58E4C">
+    II.
   </text>
-  <text x="336" y="92" class="sans" font-size="12.5" fill="#57606A">
-    Contrast, mood, and cohesive tonal balance
+  <text x="368" y="80" class="serif" font-size="15.5" fill="#2C221E">
+    Color Grading
+  </text>
+  <text x="368" y="102" class="sans" font-size="11.5" fill="#78685E">
+    Warmth, contrast, and cohesive tonal mood
   </text>
 
   <!-- Hairline divider 2 -->
-  <line x1="598" y1="58" x2="598" y2="104" stroke="#D8DEE4" stroke-width="1" />
+  <line x1="600" y1="62" x2="600" y2="112" stroke="#E5DACB" stroke-width="1" />
 
   <!-- Column 3 -->
-  <text x="622" y="71" class="mono" font-size="10.5" letter-spacing="1" fill="#1F2328" font-weight="600">
-    03 / GRAPHIC DESIGN
+  <text x="628" y="80" class="serif" font-size="14" font-style="italic" fill="#B58E4C">
+    III.
   </text>
-  <text x="622" y="92" class="sans" font-size="12.5" fill="#57606A">
-    Typography, grids, and clean visual systems
+  <text x="656" y="80" class="serif" font-size="15.5" fill="#2C221E">
+    Graphic Design
+  </text>
+  <text x="656" y="102" class="sans" font-size="11.5" fill="#78685E">
+    Typography, proportion, and editorial systems
   </text>
 </svg>
