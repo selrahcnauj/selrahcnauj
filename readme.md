@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-v3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-v3-light.svg">
-  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-v3-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-v4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-v4-light.svg">
+  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-v4-light.svg" width="100%">
 </picture>
 
 <br>
