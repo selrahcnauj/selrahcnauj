@@ -7,44 +7,36 @@
       .sans {
         font-family: "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
       }
-      @keyframes stripFadeIn {
+      @keyframes filmCureText {
         0% { opacity: 0; }
         100% { opacity: 1; }
       }
-      @keyframes fadeInItem {
-        0% { opacity: 0; transform: translateY(6px); }
-        100% { opacity: 1; transform: translateY(0); }
+      .cure-1 {
+        animation: filmCureText 1.8s cubic-bezier(0.37, 0, 0.63, 1) 0.30s 1 both;
       }
-      .strip-in {
-        animation: stripFadeIn 0.45s ease-out 0s 1 both;
+      .cure-2 {
+        animation: filmCureText 1.8s cubic-bezier(0.37, 0, 0.63, 1) 0.80s 1 both;
       }
-      .item-1 {
-        animation: fadeInItem 0.55s ease-out 0.25s 1 both;
-      }
-      .item-2 {
-        animation: fadeInItem 0.55s ease-out 0.45s 1 both;
-      }
-      .item-3 {
-        animation: fadeInItem 0.55s ease-out 0.65s 1 both;
+      .cure-3 {
+        animation: filmCureText 1.8s cubic-bezier(0.37, 0, 0.63, 1) 1.30s 1 both;
       }
       @media (prefers-reduced-motion: reduce) {
-        .strip-in, .item-1, .item-2, .item-3 {
+        .cure-1, .cure-2, .cure-3 {
           animation: none;
           opacity: 1;
-          transform: none;
         }
       }
     </style>
   </defs>
 
-  <g transform="rotate(-1.3, 450, 94)" class="strip-in">
-    <!-- Flat offset shadow -->
+  <g transform="rotate(-1.3, 450, 94)">
+    <!-- Flat offset shadow (static) -->
     <rect x="29" y="21" width="852" height="156" rx="6" fill="#0A0807" />
 
-    <!-- Warm walnut 35mm film strip body -->
+    <!-- Warm walnut 35mm film strip body (static) -->
     <rect x="24" y="16" width="852" height="156" rx="6" fill="#4A372A" stroke="#B8965A" stroke-width="1.2" stroke-opacity="0.72" />
 
-    <!-- Top sprocket holes -->
+    <!-- Top sprocket holes (static) -->
     <rect x="48" y="22" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
     <rect x="82" y="22" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
     <rect x="116" y="22" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
@@ -70,7 +62,7 @@
     <rect x="796" y="22" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
     <rect x="830" y="22" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
 
-    <!-- Bottom sprocket holes -->
+    <!-- Bottom sprocket holes (static) -->
     <rect x="48" y="157" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
     <rect x="82" y="157" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
     <rect x="116" y="157" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
@@ -96,16 +88,16 @@
     <rect x="796" y="157" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
     <rect x="830" y="157" width="14" height="9" rx="2" fill="#0D1117" stroke="#2B2018" stroke-width="0.7" />
 
-    <!-- Champagne gold film-edge markings on dedicated clean rail -->
+    <!-- Champagne gold film-edge markings on dedicated clean rail (static) -->
     <text x="48" y="151.5" class="sans" font-size="7.5" font-weight="600" letter-spacing="1.4" fill="#E8CA8C">01A</text>
     <text x="150" y="151.5" class="sans" font-size="7.5" font-weight="600" letter-spacing="1.8" fill="#E8CA8C">SELRAH 400</text>
     <text x="322" y="151.5" class="sans" font-size="7.5" font-weight="600" letter-spacing="1.4" fill="#E8CA8C">02A</text>
     <text x="596" y="151.5" class="sans" font-size="7.5" font-weight="600" letter-spacing="1.4" fill="#E8CA8C">03A</text>
     <text x="852" y="151.5" class="sans" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#E8CA8C" text-anchor="end">35MM</text>
 
-    <!-- Frame 01A: Photography and Videography -->
-    <g class="item-1">
-      <rect x="48" y="38" width="256" height="104" rx="5" fill="#1B1613" stroke="#7E633E" stroke-width="0.9" />
+    <!-- Frame 01A: static box, curing text and icon -->
+    <rect x="48" y="38" width="256" height="104" rx="5" fill="#1B1613" stroke="#7E633E" stroke-width="0.9" />
+    <g class="cure-1">
       <g transform="translate(268, 50)" stroke="#D4B47A" stroke-width="1.2" fill="none">
         <path d="M0 5 V0 H5" />
         <path d="M15 0 H20 V5" />
@@ -124,9 +116,9 @@
       </text>
     </g>
 
-    <!-- Frame 02A: Color Grading -->
-    <g class="item-2">
-      <rect x="322" y="38" width="256" height="104" rx="5" fill="#1B1613" stroke="#7E633E" stroke-width="0.9" />
+    <!-- Frame 02A: static box, curing text and icon -->
+    <rect x="322" y="38" width="256" height="104" rx="5" fill="#1B1613" stroke="#7E633E" stroke-width="0.9" />
+    <g class="cure-2">
       <g transform="translate(528, 53)">
         <rect x="0" y="0" width="7" height="10" rx="1.5" fill="#2A211C" stroke="#5A4839" stroke-width="0.5" />
         <rect x="9" y="0" width="7" height="10" rx="1.5" fill="#8C6A4A" />
@@ -144,9 +136,9 @@
       </text>
     </g>
 
-    <!-- Frame 03A: Graphic Design -->
-    <g class="item-3">
-      <rect x="596" y="38" width="256" height="104" rx="5" fill="#1B1613" stroke="#7E633E" stroke-width="0.9" />
+    <!-- Frame 03A: static box, curing text and icon -->
+    <rect x="596" y="38" width="256" height="104" rx="5" fill="#1B1613" stroke="#7E633E" stroke-width="0.9" />
+    <g class="cure-3">
       <g transform="translate(814, 50)">
         <rect x="0" y="0" width="22" height="16" rx="2" stroke="#D4B47A" stroke-width="0.9" fill="none" opacity="0.65" />
         <line x1="11" y1="0" x2="11" y2="16" stroke="#D4B47A" stroke-width="0.5" opacity="0.35" />
