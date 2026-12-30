@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-hero-light.svg">
+  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-hero-light.svg" width="100%">
 </picture>
 
 <br>
@@ -42,9 +42,9 @@ I work where engineering, interface design, and visual direction meet — shapin
 ### Beyond Code
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/craft-light.svg">
-  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/craft-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/visual-craft-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/visual-craft-light.svg">
+  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/visual-craft-light.svg" width="100%">
 </picture>
 
 <br>
