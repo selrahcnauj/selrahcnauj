@@ -1,14 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-hero-light.svg">
-  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-v2-light.svg">
+  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-v2-light.svg" width="100%">
 </picture>
 
 <br>
-
-I work where engineering, interface design, and visual direction meet — shaping complex systems into calm, thoughtful, and well-crafted products.
-
----
 
 ### Focus
 
@@ -29,22 +25,22 @@ I work where engineering, interface design, and visual direction meet — shapin
 
 ### Tools & Craft
 
-![ReactJS](https://img.shields.io/badge/ReactJS-3E3129?style=flat-square&logo=react&logoColor=FAF7F2)
-![TypeScript](https://img.shields.io/badge/TypeScript-8C6A4A?style=flat-square&logo=typescript&logoColor=FAF7F2)
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-3E3129?style=flat-square&labelColor=3E3129)
-![ReactJS SEO](https://img.shields.io/badge/ReactJS_SEO-8C6A4A?style=flat-square&labelColor=8C6A4A)
-![Figma](https://img.shields.io/badge/Figma-3E3129?style=flat-square&logo=figma&logoColor=FAF7F2)
-![MCP](https://img.shields.io/badge/MCP-8C6A4A?style=flat-square&labelColor=8C6A4A)
-![AI Workflows](https://img.shields.io/badge/AI_Workflows-3E3129?style=flat-square&labelColor=3E3129)
+![ReactJS](https://img.shields.io/badge/ReactJS-2C231D?style=flat-square&logo=react&logoColor=EFE6D8)
+![TypeScript](https://img.shields.io/badge/TypeScript-EFE6D8?style=flat-square&logo=typescript&logoColor=2C231D)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-B08D57?style=flat-square&labelColor=B08D57)
+![ReactJS SEO](https://img.shields.io/badge/ReactJS_SEO-EFE6D8?style=flat-square&labelColor=EFE6D8)
+![Figma](https://img.shields.io/badge/Figma-2C231D?style=flat-square&logo=figma&logoColor=EFE6D8)
+![MCP](https://img.shields.io/badge/MCP-B08D57?style=flat-square&labelColor=B08D57)
+![AI Workflows](https://img.shields.io/badge/AI_Workflows-EFE6D8?style=flat-square&labelColor=EFE6D8)
 
 ---
 
 ### Beyond Code
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/visual-craft-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/visual-craft-light.svg">
-  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/visual-craft-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/craft-v2-light.svg">
+  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/craft-v2-light.svg" width="100%">
 </picture>
 
 <br>
@@ -53,6 +49,6 @@ I work where engineering, interface design, and visual direction meet — shapin
 
 <p align="center">
   <a href="https://ko-fi.com/selrahcnauj">
-    <img src="https://img.shields.io/badge/Support_on_Ko--fi-8C6A4A?style=flat-square&logo=ko-fi&logoColor=FAF7F2" alt="Support on Ko-fi" />
+    <img src="https://img.shields.io/badge/Support_on_Ko--fi-B08D57?style=flat-square&logo=ko-fi&logoColor=2C231D" alt="Support on Ko-fi" />
   </a>
 </p>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" fill="none">
+  <defs>
+    <style>
+      .serif {
+        font-family: "Didot", "Bodoni MT", "Palatino Linotype", "Book Antiqua", "Iowan Old Style", Georgia, serif;
+      }
+      .sans {
+        font-family: "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <!-- Warm light beige matte card (static, zero animation) -->
+  <rect x="0.5" y="0.5" width="899" height="127" rx="10" fill="#EFE6D8" stroke="#D5C5AE" />
+
+  <!-- Refined espresso header strip for contrast -->
+  <path d="M1 10.5 A9.5 9.5 0 0 1 10.5 1 L889.5 1 A9.5 9.5 0 0 1 899 10.5 L899 34 L1 34 Z" fill="#2C221E" />
+  <line x1="1" y1="34" x2="899" y2="34" stroke="#B08D57" stroke-width="0.9" />
+
+  <text x="450" y="21.5" class="sans" font-size="8.5" letter-spacing="2.8" fill="#EFE6D8" text-anchor="middle">
+    BEYOND CODE  &#x00B7;  VISUAL CRAFT
+  </text>
+
+  <!-- Column 1 -->
+  <text x="44" y="72" class="serif" font-size="14" font-style="italic" fill="#9A7840">
+    I.
+  </text>
+  <text x="66" y="72" class="serif" font-size="16" fill="#241C17">
+    Photography &amp; Videography
+  </text>
+  <text x="66" y="95" class="sans" font-size="11.5" fill="#6F5E50">
+    Framing, natural light, and visual pacing
+  </text>
+
+  <!-- Divider 1 -->
+  <line x1="316" y1="52" x2="316" y2="106" stroke="#D5C5AE" stroke-width="1" />
+
+  <!-- Column 2 -->
+  <text x="344" y="72" class="serif" font-size="14" font-style="italic" fill="#9A7840">
+    II.
+  </text>
+  <text x="369" y="72" class="serif" font-size="16" fill="#241C17">
+    Color Grading
+  </text>
+  <text x="369" y="95" class="sans" font-size="11.5" fill="#6F5E50">
+    Warmth, contrast, and tonal mood
+  </text>
+
+  <!-- Divider 2 -->
+  <line x1="598" y1="52" x2="598" y2="106" stroke="#D5C5AE" stroke-width="1" />
+
+  <!-- Column 3 -->
+  <text x="626" y="72" class="serif" font-size="14" font-style="italic" fill="#9A7840">
+    III.
+  </text>
+  <text x="655" y="72" class="serif" font-size="16" fill="#241C17">
+    Graphic Design
+  </text>
+  <text x="655" y="95" class="sans" font-size="11.5" fill="#6F5E50">
+    Typography, grids, and visual systems
+  </text>
+</svg>
