@@ -1,29 +1,19 @@
 # Hi! I'm selrah
 
-A Full-Stack Developer specializing in Front-End UI/UX Design & Development
+Product Engineer, UI/UX Design, Graphic Design
 
 ## Experience
-- Full-Stack ReactJS Web
-- Web Service through Express, JS, and TypeScript (Discord Bots)
-- Front-End Web Designs
-- Android Java Applications
+- Mobile ERP UI/UX Development
+- Legacy -> Modern Development
+- Plugins (MCP, Discord bots)
+- AI Workflows
 
-## Projects
-**E-Commerce Web System**
-- Google LLM (Smarter Menu & Package Recommendations based on User Preference & Instruction)
-- Ordering System, Order Management, Integrated Payment Solutions, CMS, CRM
-- ReactJS, Google LLM, Google Cloud Platform, Maya Payment Solutions, Lalamove API
-
-
-## Programming Languages & Technologies
-
-| Type | Language/Tech |
-|-----------|--------|
-| Front-End | `React JS, JavaScript, Tailwind, HTML, CSS, PHP` |
-| Back-End | `JavaScript, TypeScript, Firebase, Java, SQL, Google Cloud Platform, Node JS` |
-
+## Familiar Tech
+- UI/UX Development, ReactJS, ReactJS SEO Methodologies, AI-assisted workflows
 
 ## Interests
 - Photography & Videography
 - Color Grading
 - Graphic Design
+
+[Support me](https://ko-fi.com/selrahcnauj)
