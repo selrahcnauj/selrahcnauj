@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-v8-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-v8-light.svg">
-  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-v8-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/photocard-v9-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/photocard-v9-light.svg">
+  <img alt="selrah — Product Engineer, UI/UX Design, Graphic Design" src="./assets/photocard-v9-light.svg" width="100%">
 </picture>
 
 <br>
@@ -38,9 +38,9 @@
 ### Beyond Code
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-v3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/craft-v3-light.svg">
-  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/craft-v3-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-v4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/craft-v4-light.svg">
+  <img alt="Visual craft: Photography & Videography, Color Grading, Graphic Design" src="./assets/craft-v4-light.svg" width="100%">
 </picture>
 
 <br>
